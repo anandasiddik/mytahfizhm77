@@ -1,19 +1,29 @@
+
 {
-  "id": "/my-m77-pwa/",
-  "name": "My M77",
-  "short_name": "My M77",
-  "description": "Aplikasi monitoring hafalan santri Rumah Tahfizh Yayasan Kawan M77.",
+  "id": "/mytahfizhm77/",
+  "name": "My Tahfizh M77",
+  "short_name": "My Tahfizh",
+  "description": "Sistem Monitoring Rumah Tahfizh Kawan M77.",
   "lang": "id",
-  "start_url": "/my-m77-pwa/?source=pwa",
-  "scope": "/my-m77-pwa/",
+  "start_url": "/mytahfizhm77/?source=pwa",
+  "scope": "/mytahfizhm77/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
-  "theme_color": "#087b78",
+  "theme_color": "#087b45",
   "categories": ["education"],
   "icons": [
-    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
-    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
   ]
 }
