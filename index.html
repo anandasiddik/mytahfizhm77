@@ -1,54 +1,165 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#087b78">
-<meta name="description" content="My M77 - Rumah Tahfizh Yayasan Kawan M77">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+<meta name="theme-color" content="#087b45">
+<meta name="description" content="My Tahfizh M77 - Sistem Monitoring Rumah Tahfizh Kawan M77">
+
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="My M77">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<link rel="manifest" href="manifest.json">
+<meta name="apple-mobile-web-app-title" content="My Tahfizh">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+
+<link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
-<title>My M77</title>
+
+<title>My Tahfizh M77</title>
+
 <style>
-*{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;display:grid;place-items:center;padding:22px;font-family:Arial,sans-serif;background:linear-gradient(145deg,#e8f8f7,#fff 55%,#fff1dd);color:#164c50}
-main{width:min(100%,420px);padding:28px 22px;text-align:center;background:#ffffffed;border:1px solid #dfebeb;border-radius:26px;box-shadow:0 18px 48px #07545d1c}
-img{width:min(40vw,150px);height:auto;border-radius:22px}
-h1{margin:16px 0 6px;font-size:30px}
-p{color:#587777;line-height:1.5;margin:0 0 22px}
-a.btn{display:block;width:100%;padding:16px;border-radius:14px;background:linear-gradient(100deg,#087b78,#13a99a);color:#fff;font-weight:bold;font-size:16px;text-decoration:none}
-small{display:block;margin-top:20px;color:#799090;line-height:1.5}
-/* Mode aplikasi (terinstal) */
-body.app{display:block;padding:0;background:#fff}
-body.app main{display:none}
-#frame{display:none;position:fixed;inset:0;width:100%;height:100%;border:0;
-  padding-top:env(safe-area-inset-top);background:#fff}
-body.app #frame{display:block}
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  place-items: center;
+  padding: 22px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(145deg, #e9f6ed, #ffffff 55%, #f1f8e9);
+  color: #075c35;
+}
+
+main {
+  width: min(100%, 420px);
+  padding: 32px 24px;
+  text-align: center;
+  background: #ffffff;
+  border: 1px solid #e0ecdf;
+  border-radius: 26px;
+  box-shadow: 0 18px 48px rgba(0, 80, 40, 0.10);
+}
+
+.logo {
+  width: min(45vw, 170px);
+  height: auto;
+  object-fit: contain;
+}
+
+h1 {
+  margin: 18px 0 8px;
+  font-size: 29px;
+  font-weight: 800;
+  color: #075c35;
+}
+
+h1 span {
+  color: #79b91b;
+}
+
+p {
+  color: #647b69;
+  line-height: 1.6;
+  margin: 0 0 25px;
+}
+
+.btn {
+  display: block;
+  width: 100%;
+  padding: 16px;
+  border-radius: 14px;
+  background: linear-gradient(100deg, #075c35, #79b91b);
+  color: white;
+  font-weight: bold;
+  font-size: 16px;
+  text-decoration: none;
+}
+
+small {
+  display: block;
+  margin-top: 22px;
+  color: #829187;
+  line-height: 1.6;
+}
+
+body.app {
+  display: block;
+  padding: 0;
+  background: white;
+}
+
+body.app main {
+  display: none;
+}
+
+#frame {
+  display: none;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  background: white;
+}
+
+body.app #frame {
+  display: block;
+}
 </style>
 </head>
+
 <body>
+
 <main>
-  <img src="./icons/icon-512.png" alt="Logo My M77" width="150" height="150">
-  <h1>My M77</h1>
-  <p>Rumah Tahfizh Yayasan Kawan M77</p>
-  <a class="btn" href="https://script.google.com/macros/s/AKfycbzLUVs-MHk7nIBm7QiVIVmWJZZuKttKZpChFoMhW74jHLM0XABx8mGmY2g5kZ3Se3YO/exec">Buka Aplikasi My M77</a>
-  <small>Login menggunakan username dan password My M77.<br>
-  Tip: pasang ke layar utama lewat menu browser (Android: "Instal aplikasi", iPhone: Share → "Tambah ke Layar Utama").</small>
+  <img
+    class="logo"
+    src="./icons/icon-512.png"
+    alt="Logo My Tahfizh M77"
+    width="170"
+    height="170"
+  >
+
+  <h1>My Tahfizh <span>M77</span></h1>
+
+  <p>
+    Sistem Monitoring<br>
+    Rumah Tahfizh Yayasan Kawan M77
+  </p>
+
+  <a class="btn"
+     href="https://script.google.com/macros/s/AKfycbzLUVs-MHk7nIBm7QiVIVmWJZZuKttKZpChFoMhW74jHLM0XABx8mGmY2g5kZ3Se3YO/exec">
+    Buka Aplikasi
+  </a>
+
+  <small>
+    Login menggunakan username dan password Anda.<br>
+    Pasang aplikasi melalui menu browser atau Tambah ke Layar Utama.
+  </small>
 </main>
-<iframe id="frame" title="My M77" allow="clipboard-write; camera; microphone; geolocation"></iframe>
+
+<iframe
+  id="frame"
+  title="My Tahfizh M77"
+  allow="clipboard-write; camera; microphone; geolocation">
+</iframe>
 
 <script>
 const APP_URL = 'https://script.google.com/macros/s/AKfycbzLUVs-MHk7nIBm7QiVIVmWJZZuKttKZpChFoMhW74jHLM0XABx8mGmY2g5kZ3Se3YO/exec';
-const isApp = matchMedia('(display-mode: standalone)').matches
-  || matchMedia('(display-mode: fullscreen)').matches
-  || navigator.standalone === true
-  || document.referrer.startsWith('android-app://')
-  || new URLSearchParams(location.search).get('source') === 'pwa';
+
+const isApp =
+  matchMedia('(display-mode: standalone)').matches ||
+  matchMedia('(display-mode: fullscreen)').matches ||
+  navigator.standalone === true ||
+  document.referrer.startsWith('android-app://') ||
+  new URLSearchParams(location.search).get('source') === 'pwa';
 
 if (isApp) {
   document.body.classList.add('app');
@@ -56,8 +167,12 @@ if (isApp) {
 }
 
 if ('serviceWorker' in navigator) {
-  addEventListener('load', () => navigator.serviceWorker.register('./service-worker.js').catch(console.error));
+  addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+      .catch(console.error);
+  });
 }
 </script>
+
 </body>
 </html>
